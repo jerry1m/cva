@@ -1,0 +1,28 @@
+# 数据
+data/
+# 权重/检查点
+ckpt/
+pretrained_weights/
+*.pth
+*.pth.tar
+*.safetensors
+# 日志文件 (只排除 log_ 和 training_log_ 开头的)
+log_*.txt
+training_log_*.txt
+run_*.log
+screen_*.log
+# 结果
+results/
+pred_results/
+output/
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+# 系统
+.DS_Store
+.thumbs
+# 环境
+conda_env.yml
+requirements.txt
